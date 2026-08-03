@@ -1,0 +1,16 @@
+{
+  "id": "generic_midsize_v1",
+  "display_name": "Generic Virtual Mid-size Car",
+  "wheelbase_m": 2.75,
+  "length_m": 4.65,
+  "width_m": 1.82,
+  "mass_kg": 1550.0,
+  "max_steering_angle_rad": 0.58,
+  "max_forward_speed_mps": 25.0,
+  "max_reverse_speed_mps": 4.0,
+  "max_acceleration_mps2": 2.8,
+  "max_service_deceleration_mps2": 6.5,
+  "drag_per_second": 0.025,
+  "control_timeout_s": 0.5,
+  "minimum_obstacle_margin_m": 2.5
+}
